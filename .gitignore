@@ -1,0 +1,23 @@
+
+!.env.example
+
+# Maven
+target/
+
+# Allure
+allure-results/
+allure-report/
+
+# IDE
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
